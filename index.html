@@ -544,6 +544,7 @@ html{scroll-padding-top:64px}
 .hero .links-row a:first-child{background:var(--accent);color:var(--on-accent);padding:11px 22px;border-radius:980px;font-weight:400}
 .hero .links-row a:first-child:hover{text-decoration:none!important;background:var(--accent-hover)}
 .hero-photo{justify-self:center;width:100%;max-width:1040px;aspect-ratio:16/9;border-radius:22px;border:0}
+.hero-photo img{object-position:65% 23%}
 @media (max-width:880px){.hero-photo{aspect-ratio:4/3}.hero .wrap{padding-block:48px 40px}}
 
 /* alternating full-bleed bands */
@@ -631,6 +632,42 @@ footer a{color:var(--body)}
 .allies .li-tag{margin-left:8px}
 .allies .n>a.li-link:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .allies .r{font-size:.86rem;color:var(--muted);margin-top:2px}
+
+/* SICB 2027 */
+#sicb{background:var(--bg);--g:#4A6B4D;--b:#35617F;--v:#63408A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #sicb{--g:#A9CBAA;--b:#9FC4DE;--v:#CDB4EA}}
+:root[data-theme="dark"] #sicb{--g:#A9CBAA;--b:#9FC4DE;--v:#CDB4EA}
+#sicb>.wrap{padding-block:48px 88px}
+#sicb .head{margin-bottom:36px}
+#sicb h2 em{font-style:normal;background:linear-gradient(90deg,var(--g),var(--b),var(--v));-webkit-background-clip:text;background-clip:text;color:transparent}
+#sicb .sicb-where{margin-top:12px;font-weight:600;color:var(--ink)}
+#sicb .sicb-where+p{margin-top:8px}
+.sicb-days{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.9fr);gap:16px;align-items:start}
+.sicb-day{--c:var(--g);background:color-mix(in srgb,var(--c) 9%,var(--surface));border-radius:22px;padding:20px 20px 8px;min-width:0}
+.sicb-day.tue{--c:var(--b)}
+.sicb-day.wed{--c:var(--v)}
+.sicb-day h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:1.45rem;padding-bottom:12px;border-bottom:2px solid var(--c)}
+.sicb-day time{font-size:.92rem;font-weight:600;letter-spacing:0;color:var(--c)}
+.sicb-day ul{list-style:none;margin:0;padding:0}
+.sicb-day li{padding:14px 0}
+.sicb-day li+li{border-top:1px solid color-mix(in srgb,var(--c) 22%,transparent)}
+.sicb-day.wed ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.sicb-day.wed li:nth-child(2){border-top:0}
+.sicb-nb{white-space:nowrap}
+.sicb-meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 8px;font-size:.84rem;font-weight:600}
+.sicb-time{color:var(--c);font-variant-numeric:tabular-nums}
+.sicb-kind{font-size:.74rem;color:var(--ink);background:color-mix(in srgb,var(--c) 18%,var(--surface));border-radius:980px;padding:2px 10px}
+.sicb-day h4{font-size:1.06rem;line-height:1.28;letter-spacing:-.015em;margin-top:6px}
+.sicb-day p{font-size:.9rem;line-height:1.4;color:var(--body);margin-top:4px}
+.sicb-day p b{font-weight:600;color:var(--ink)}
+.sicb-who{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;margin-top:10px;align-items:start}
+.sicb-who .avatar{width:44px;height:44px}
+.sicb-who .avatar-ini{background:color-mix(in srgb,var(--c) 18%,var(--surface))}
+.sicb-day .sicb-who h4{margin-top:0;font-size:1rem;text-wrap:pretty}
+.sicb-guilds{margin:28px auto 0;max-width:60em;text-align:center;font-size:.88rem;color:var(--body)}
+.sicb-guilds b{display:block;font-weight:600;color:var(--ink)}
+@media (max-width:1040px){.sicb-days{grid-template-columns:repeat(2,minmax(0,1fr))}.sicb-day.wed{grid-column:1/-1}}
+@media (max-width:640px){.sicb-days{grid-template-columns:1fr}.sicb-day.wed ul{grid-template-columns:1fr}.sicb-day.wed li:nth-child(2){border-top:1px solid color-mix(in srgb,var(--c) 22%,transparent)}#sicb>.wrap{padding-block:32px 56px}}
 </style>
 </head>
 <body>
@@ -641,6 +678,7 @@ footer a{color:var(--body)}
       <span>Andrew K. Schulz</span>
     </a>
     <nav class="links" aria-label="Sections">
+      <a href="#sicb">SICB 2027</a>
       <a href="#lore">Bio</a>
       <a href="#quests">Research</a>
       <a href="#legend">Highlight</a>
@@ -676,9 +714,181 @@ footer a{color:var(--body)}
         </div>
       </div>
       <figure class="slot hero-photo" data-slot>
-        <img src="images/hero-whisker.jpg" fetchpriority="high" width="1600" height="1066" alt="A researcher in blue lab gloves holds a single elephant whisker up to the light">
+        <img src="images/hero-poster.jpg" fetchpriority="high" width="1920" height="1280" alt="Andrew K. Schulz holds a black tactile 3D print in front of a research poster on tactile sensing in elephant whiskers">
         
       </figure>
+    </div>
+  </section>
+
+  <!-- SICB 2027: to retire after the meeting, delete this section, its nav link and the "SICB 2027" styles -->
+  <section class="block" id="sicb">
+    <div class="wrap">
+      <div class="head">
+        <div class="chap"><span class="rune">0 · World of SICBcraft</span></div>
+        <div>
+          <h2>Schulz at <em>SICB 2027</em></h2>
+          <p class="sicb-where">Pittsburgh · January 3–7</p>
+          <p>Find the Schulz Squad and collaborators: thirteen quests and a workshop over three days, with a party of forty adventurers from thirteen guilds.</p>
+        </div>
+      </div>
+      <div class="sicb-days">
+        <article class="sicb-day mon">
+          <h3>Monday <time datetime="2027-01-04">January 4</time></h3>
+          <ul>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">8:30–8:45 AM</span><span class="sicb-kind">Talk</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/grace-vance.jpg" alt="Portrait of Grace E. Vance" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Stretched thin: fish skin biomechanics</h4>
+                  <p><b>Grace E. Vance</b> <span class="sicb-nb">+ 3 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">12:00–1:30 PM</span><span class="sicb-kind">Workshop</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/brooke-fitzwater.jpg" alt="Portrait of Brooke Fitzwater" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Being Disabled/<wbr>Neurodivergent in Biology</h4>
+                  <p><b>Brooke Fitzwater</b> <span class="sicb-nb">+ 5 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">3:30–5:30 PM</span><span class="sicb-kind">Poster</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/marta-hess.jpg" alt="Portrait of Marta Sofia Hess" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Cling, puke, repeat: clingfish limpet feeding</h4>
+                  <p><b>Marta Sofia Hess</b> <span class="sicb-nb">+ 7 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">3:30–5:30 PM</span><span class="sicb-kind">Best Student Poster</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/squad/megan-vandenberg.jpg" alt="Portrait of Megan Vandenberg" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Bony plates store energy for fast escapes</h4>
+                  <p><b>Megan Vandenberg</b> <span class="sicb-nb">+ 5 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </article>
+        <article class="sicb-day tue">
+          <h3>Tuesday <time datetime="2027-01-05">January 5</time></h3>
+          <ul>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">10:15–10:30 AM</span><span class="sicb-kind">Talk</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/kaylin-chong.jpg" alt="Portrait of Kaylin L. Chong" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Hypostomal harpoons: how ticks hold on</h4>
+                  <p><b>Kaylin L. Chong</b> <span class="sicb-nb">+ 3 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">11:00–11:30 AM</span><span class="sicb-kind">Symposium</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/andrew-schulz.jpg" alt="Portrait of Andrew K. Schulz" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Material intelligence of animal whiskers</h4>
+                  <p><b>Andrew K. Schulz</b> <span class="sicb-nb">+ 8 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">1:45–2:00 PM</span><span class="sicb-kind">Best Student Talk</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/squad/natalia-gonzalez.jpg" alt="Portrait of Natalia Gonzalez-Vazquez" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Opposing stiffness gradients in rictal bristles</h4>
+                  <p><b>Natalia Gonzalez-Vazquez</b> <span class="sicb-nb">+ 11 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </article>
+        <article class="sicb-day wed">
+          <h3>Wednesday <time datetime="2027-01-06">January 6</time></h3>
+          <ul>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">11:00–11:15 AM</span><span class="sicb-kind">Talk</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/james-clinton.jpg" alt="Portrait of James Clinton" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>A robophysical model of syngnathid suction</h4>
+                  <p><b>James Clinton</b> <span class="sicb-nb">+ 5 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">11:00–11:15 AM</span><span class="sicb-kind">Talk</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/elias-menjivar.jpg" alt="Portrait of Elias Menjivar" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Armor with a twist: poacher fin locomotion</h4>
+                  <p><b>Elias Menjivar</b> <span class="sicb-nb">+ 4 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">2:00–2:15 PM</span><span class="sicb-kind">Talk</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/nadia-pourshahmir.jpg" alt="Portrait of Nadia Pourshahmir" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>An unexpected tail of pipefish flexibility</h4>
+                  <p><b>Nadia Pourshahmir</b> <span class="sicb-nb">+ 5 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">2:15–2:30 PM</span><span class="sicb-kind">Talk</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/squad/megan-vandenberg.jpg" alt="Portrait of Megan Vandenberg" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Armor allows a stiffness–damping tradeoff</h4>
+                  <p><b>Megan Vandenberg</b> <span class="sicb-nb">+ 5 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">2:30–2:45 PM</span><span class="sicb-kind">Talk</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/ava-luenenborg.jpg" alt="Portrait of Ava Luenenborg" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Spin to win: rotational feeding in fish</h4>
+                  <p><b>Ava Luenenborg</b> <span class="sicb-nb">+ 5 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">3:30–5:30 PM</span><span class="sicb-kind">Poster</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/squad/natalia-gonzalez.jpg" alt="Portrait of Natalia Gonzalez-Vazquez" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>TAMP-OS: tactile 3D-printable lithographs</h4>
+                  <p><b>Natalia Gonzalez-Vazquez</b> <span class="sicb-nb">+ 6 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="sicb-meta"><span class="sicb-time">3:30–5:30 PM</span><span class="sicb-kind">Poster</span></div>
+              <div class="sicb-who">
+                <img class="avatar" src="images/sicb/mollie-schofer.jpg" alt="Portrait of Mollie Schofer" width="44" height="44" loading="lazy">
+                <div>
+                  <h4>Growing a grip: clingfish adhesion scaling</h4>
+                  <p><b>Mollie Schofer</b> <span class="sicb-nb">+ 5 co-adventurers</span></p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+      <p class="sicb-guilds"><b>Allied guilds</b> <span class="sicb-nb">University of Washington</span> · <span class="sicb-nb">UC Irvine</span> · <span class="sicb-nb">Harvard University</span> · <span class="sicb-nb">MPI for Biological Intelligence</span> · <span class="sicb-nb">Humboldt University of Berlin</span> · <span class="sicb-nb">UC Santa Barbara</span> · <span class="sicb-nb">Georgia Tech</span> · <span class="sicb-nb">UW Tacoma</span> · <span class="sicb-nb">Purdue University</span> · <span class="sicb-nb">Clemson University</span> · <span class="sicb-nb">CSU Long Beach</span> · <span class="sicb-nb">Tel Aviv University</span></p>
     </div>
   </section>
 
@@ -891,6 +1101,8 @@ footer a{color:var(--body)}
       </div>
       <ul class="press-list">
         <li><span class="py">2026</span><div class="pb2"><div class="pp">Elephant whiskers · <i>Science</i></div><p class="pf">Featured in <a href="https://www.nytimes.com/2026/02/12/science/elephant-whiskers.html">The New York Times</a>, <a href="https://www.npr.org/2026/02/13/nx-s1-5707857/what-elephant-whiskers-can-teach-us-about-touch">NPR</a>, <a href="https://www.washingtonpost.com/science/2026/02/12/elephant-whiskers/">The Washington Post</a>, <a href="https://www.scientificamerican.com/article/elephants-peculiar-whiskers-help-them-sense-the-world-around-them/">Scientific American</a>, <a href="https://www.spektrum.de/news/forscher-entschluesseln-den-feinfuehligen-tastsinn-von-elefanten/2309218">Spektrum der Wissenschaft</a>, and over 200 other news outlets.</p></div></li>
+        <li><span class="py">2026</span><div class="pb2"><div class="pp">Robot leg with sub-millisecond reflexes · <i>Advanced Science</i></div><p class="pf">Featured in <a href="https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html">Tech Xplore</a>, <a href="https://www.scinexx.de/news/technik/roboter-reagiert-bis-zu-1-000-mal-schneller-als-typische-biologische-reflexe/">scinexx</a>, <a href="https://www.nanowerk.com/news2/robotics/newsid=70843.php">Nanowerk</a> and <a href="https://de.nachrichten.yahoo.com/roboterbein-k%C3%BCnstlichen-muskeln-landet-kartoffelchips-114317138.html">Yahoo Nachrichten</a>.</p></div></li>
+        <li><span class="py">2026</span><div class="pb2"><div class="pp">Early signs of skin aging in collagen · <i>ACS Nano</i></div><p class="pf">Featured in <a href="https://scitechdaily.com/skin-damage-may-begin-long-before-you-can-see-it/">SciTechDaily</a>, <a href="https://www.sciencedaily.com/releases/2026/07/260716023554.htm">ScienceDaily</a> and <a href="https://www.medicaldaily.com/skin-collagen-molecular-damage-before-wrinkles-acs-nano-hiroshima-2026-476309">Medical Daily</a>.</p></div></li>
         <li><span class="py">2024</span><div class="pb2"><div class="pp">Elephant trunk wrinkles · <i>Royal Society Open Science</i></div><p class="pf">Featured in <a href="https://www.science.org/content/article/how-elephant-got-its-wrinkles"><i>Science</i></a>, <i>Nature</i>, Science Friday, <a href="https://www.kunc.org/npr-news/2024-10-13/theres-a-wrinkle-or-many-in-the-story-behind-an-elephants-trunk">NPR</a>, BBC News, and over 50 other news outlets.</p></div></li>
         <li><span class="py">2023</span><div class="pb2"><div class="pp">Exhibit · American Museum of Natural History</div><p class="pf">Research featured in the exhibit <a href="https://www.amnh.org/exhibitions/secret-world-elephants"><i>The Secret World of Elephants</i></a>.</p></div></li>
         <li><span class="py">2023</span><div class="pb2"><div class="pp">Video · True Facts</div><p class="pf">Featured in Ze Frank’s <a href="https://www.youtube.com/watch?v=QvOr1-P6XR8"><i>True Facts: Elephants</i></a> on YouTube, with 2.6 million views.</p></div></li>
@@ -942,10 +1154,13 @@ document.querySelectorAll('[data-slot]').forEach(f=>{
 /* tomes: [year, title, authors, venue, link, type(j/e/c/u/p), highlighted, badge] */
 const PUBS=[
  [2026,'Functional gradients facilitate tactile sensing in elephant whiskers','Schulz, A.K.*, Kaufmann, L.V., Smith, L.T., Philip, D.S., David, H., Lazovic Zinnanti, J., Brecht, M., Richter, G., Kuchenbecker, K.J.*','Science 391 (6786), 712–718','https://doi.org/10.1126/science.adx8981','j',1,'Legendary · Editor’s feature'],
+ [2026,'Bio-inspired robotic leg with electrically tunable mechanical impedance for sub-millisecond perturbation response','Fukushima, T., Zhang, S.L., Orhon, M., Walter, J.R., Toshimitsu, Y., Schulz, A.K., Keplinger, C.*','Advanced Science e79292','https://doi.org/10.1002/advs.79292','j',1,''],
+ [2026,'Morphology-driven structural dynamics determines batoid swimming gait','Boom, B.*, Schulz, A.K., Racy, J.M., Summers, A.P., Habtour, E., Vandenberg, M.L.','bioRxiv preprint','https://doi.org/10.64898/2026.12.10.773081','p',1,'Preprint'],
  [2026,'Hair is a functionally graded biological composite, not a uniform fiber','Schulz, A.K.*, Griego, S., Srot, V., Ballardini, G., Gonzalez-Vazquez, N., Sheehan, D., Predel, F., Balda Dayan, C., Philip, D.S., Vrencev, H., Lazovic, J., van Aken, P.A., Richter, G., Kuchenbecker, K.J.*','arXiv preprint','https://doi.org/10.48550/arXiv.2607.22023','p',1,'Preprint'],
  [2026,'Correlative multimodal framework reveals supramolecular chirality loss preceding fibrillar rarefaction in dermal collagen','Haider, A., Kochi, Y., Schulz, A.K.*, Aoyama, K., Sada, A., Sato, H., Matsumoto, E.A.*, Kadodwala, M., Matsuo, K., Inoue, K.*','ACS Nano 20, 20747–20760','https://doi.org/10.1021/acsnano.6c06602','j',0,''],
  [2026,'Ecosystem-centered robot design: towards ecoresorbable sustainability robots (ESRs)','Yılmaz Nayır, T., Fang, Y., Contreras, C., Schulz, A.K.*, Hartmann, F.*','Advanced Science e09194','https://doi.org/10.1002/advs.202509194','j',0,''],
  [2026,'TAMP-OS: an open-source workflow for tactile 3D-printable lithographs','Gonzalez-Vazquez, N., Faulkner, R., Gamez, V., Cohen, K.E., Richter, G., Stangl, A.*, Schulz, A.K.*','Integrative and Comparative Biology','https://doi.org/10.1093/icb/icag071','j',0,''],
+ [2026,'Decoupling size from magnetism: a length-scale boundary for curvature control in micrometer FePt Janus particles','Gonzalez-Vazquez, N.*, Suadiye, E., Goering, E., Miranda-Rosales, R.O., David, H., Thiele, F., Unangst, J., Schulz, A.K.*, Richter, G.*','arXiv preprint','https://arxiv.org/abs/2605.12283','p',0,'Preprint'],
  [2026,'Bridging science across species: a biomechanics outreach event at the zoo','Shriver, C.*, Davidson, A., Astley, H.C., Bhamla, S., Yung, K.L., Adams, D.S., Munteanu, V.D., Blob, R.W., Hammer, C., Taylor, S., Chang, Y., Hu, D.L., Kolar, M., Wiech, S., Mendelson III, J.R., Schulz, A.K.','Integrative Organismal Biology','https://blogs.uakron.edu/astleylab/wp-content/uploads/sites/1471/2026/06/Shriver-et-al-2026-Zoo-Atlanta-Biomechanics-Day.pdf','e',0,''],
  [2026,'Neurodivergent perceptions, experiences, and perspectives in academic biological sciences spaces','Fitzwater, B.M.*, Bressman, N.R., Brothers, C.A., … Schulz, A.K., … Lepore, T.','Integrative and Comparative Biology','https://briantissot.com/wp-content/uploads/2026/08/Fitzwater_etal_2026_Neurodivergent-perceptions-experiences-perspectives-biology.pdf','e',0,'Cover image'],
  [2026,'Expanding conservation science through emerging interdisciplinary fields','Schulz, A.K.*, Gouge, A., Madliger, C.*','Integrative and Comparative Biology','https://arxiv.org/abs/2404.15280','e',0,''],
@@ -955,6 +1170,7 @@ const PUBS=[
  [2025,'Scaly-tail organ enhances static stability during Pel’s scaly-tailed flying squirrels’ arboreal locomotion','Schulz, A.K.*, Chellapurath, M.*, Khandelwal, P.*, Rezaei, R., Merker, S., Jusufi, A.*','Journal of the Royal Society Interface 22, 227','https://royalsocietypublishing.org/doi/abs/10.1098/rsif.2024.0937','j',0,''],
  [2025,'Second harmonic generation imaging reveals entanglement of collagen fibers in the elephant trunk skin dermis','Schulz, A.K., Plotczyk, M., Sordilla, S., Boyle, M., Singal, K., Reidenberg, J.S., Hu, D.L.*, Higgins, C.*','Communications Biology 8, 17','https://www.nature.com/articles/s42003-024-07386-w','j',1,''],
  [2025,'Interdisciplinary growth of sustainability-minded engineers through conservation technology','Schulz, A.K.*, Shriver, C., Patka, A., Greiner, C., Seleb, B., Watts-Hull, R., Sullivan, C., Wallace, R., Moore, R.*','Advances in Engineering Education 13, 3','https://www.biorxiv.org/content/10.1101/2023.07.03.546429.abstract','j',0,''],
+ [2025,'Augmenting knee biomechanics through programmable knitted ExoSkin orthoses','Singal, K.*, Kirschner, S.P., Schulz, A.K.*, Sanders, E.D., Sawicki, G., Herrin, K.R., Matsumoto, E.A.*','arXiv preprint','https://arxiv.org/abs/2509.22971','p',0,'Preprint'],
  [2025,'The bioinspiration feedback loop: an interdisciplinary exchange of processes and progress between biologists and engineers','Donatelli, C.M., Vandenberg, M., Martinez, L., Schulz, A.K., Paig-Tran, M., Cohen, K.E.*','Integrative and Comparative Biology 65, 6','https://doi.org/10.1093/icb/icaf128','e',0,''],
  [2025,'Innovative techniques to investigate comparative biomaterials across disciplines and length scales','Schulz, A.K.*','Integrative and Comparative Biology 65, 6','https://academic.oup.com/icb/advance-article-abstract/doi/10.1093/icb/icaf113/8171997','e',0,''],
  [2025,'Biological armors: evolution, materials, and bioinspiration','Cohen, K.E.*, Donatelli, C.M., Schulz, A.K., Teeple, J.B., Stankowich, T., Paig-Tran, M.*','Integrative and Comparative Biology 65, 6','https://academic.oup.com/icb/advance-article-abstract/doi/10.1093/icb/icaf074/8154035','e',0,''],
@@ -1001,7 +1217,7 @@ const SIG={
  trunk:['--muted','<path d="M7 3 v8 c0 6 4 9 9 9 h3"/><path d="M11 3 v7 c0 4 2 6 5 6 h3"/>','Elephant trunk'],
  book:['--greige','<path d="M3 6 L12 8 L21 6 V18 L12 20 L3 18 Z"/><path d="M12 8 V20"/>','Engineering education']
 };
-const RULES=[[/whisker/,'whisker'],[/hair/,'hair'],[/tactile|tamp-os|lithograph/,'tactile'],[/neurodiver|autistic/,'neuro'],[/armor|fish/,'armor'],[/collagen|skin|wrinkle/,'skin'],[/robot|quadruped|hopping|\bleg\b/,'robot'],[/haptic/,'haptic'],[/squirrel|collie|locomotion/,'tail'],[/olfaction|moth/,'moth'],[/feces|drying/,'drop'],[/gallenene|optical|janus/,'crystal'],[/conservation|zoo|forage/,'leaf'],[/elephant|trunk|suction|prehensile|hydrostat/,'trunk']];
+const RULES=[[/whisker/,'whisker'],[/orthos/,'robot'],[/batoid/,'tail'],[/hair/,'hair'],[/tactile|tamp-os|lithograph/,'tactile'],[/neurodiver|autistic/,'neuro'],[/armor|fish/,'armor'],[/collagen|skin|wrinkle/,'skin'],[/robot|quadruped|hopping|\bleg\b/,'robot'],[/haptic/,'haptic'],[/squirrel|collie|locomotion/,'tail'],[/olfaction|moth/,'moth'],[/feces|drying/,'drop'],[/gallenene|optical|janus/,'crystal'],[/conservation|zoo|forage/,'leaf'],[/elephant|trunk|suction|prehensile|hydrostat/,'trunk']];
 function emblem(title){
   const t=title.toLowerCase(); const key=(RULES.find(([r])=>r.test(t))||[0,'book'])[1]; const [c,svg,name]=SIG[key];
   return `<span class="sigil" style="--c:var(${c})" title="${name}"><svg viewBox="0 0 24 24" aria-hidden="true">${svg}</svg></span>`;
@@ -1023,7 +1239,11 @@ renderPubs('hl');
 /* guild */
 /* Squad: [name, role · project, rank, photo, LinkedIn URL, group: 0 squad, 2 guest, 3 mascot, 1 alumni] */
 const MENTEES=[
- ['Fatemeh Farsijani','Research Engineer, MPI-IS · bio-inspired sensors from animal sensing','Artificer','fatemeh','https://www.linkedin.com/in/fatemeh-farsijani/',0],
+ ['Zanya Gonzalez Tellez','Research Engineer, MPI-IS Tübingen · nonlinear mechanics','Artificer','zanya','https://www.linkedin.com/in/zanya-gonzalez-tellez-26a71b279/',0],
+ ['Sonia Puértolas Martínez','Research Engineer, MPI-IS · artificial whisker sensing','Artificer','sonia','https://www.linkedin.com/in/sonia-pu%C3%A9rtolas-mart%C3%ADnez/',0],
+ ['Hoorieh Fallah','Research Engineer and M.Sc. thesis, MPI-IS · keratin gradients','Artificer','hoorieh','https://www.linkedin.com/in/hoorieh-fallah-100265288/',0],
+ ['Fatemeh Farsijani','Doctoral Researcher, MPI-IS (Haptic Intelligence Department) · bio-inspired sensors from animal sensing','Adept','fatemeh','https://www.linkedin.com/in/fatemeh-farsijani/',2],
+ ['Megan Vandenberg','Graduate Student, Univ. of Washington (Summers Lab) · biomechanics of fish armor','Adept','megan-vandenberg','https://www.linkedin.com/in/megan-louise-vandenberg-a04917209/',2],
  ['Deepti Philip','Research Engineer, MPI-IS · keratin across length scales','Artificer','deepti','https://www.linkedin.com/in/deepti-philip/',0],
  ['Arekh Tiwari','Research Engineer · robotic whiskers','Artificer','arekh','https://www.linkedin.com/in/arekhtiwari/',0],
  ['Natalia Gonzalez-Vazquez','Research Engineer, MPI-IS · thin-film functionalization','Artificer','natalia-gonzalez','https://www.linkedin.com/in/nagova/',0],
@@ -1031,10 +1251,10 @@ const MENTEES=[
  ['Olya Iaroslavtseva','Doctoral Researcher, MPI-IS (Richter Lab) · focused ion beam (FIB) of biomaterials','Adept','olya','https://www.linkedin.com/in/olga-iaroslavtseva-23718835b/',2],
  ['Natalia Sanchez Tamayo','Doctoral Researcher, MPI-IS (Robotic Materials and Haptic Intelligence Depts.) · bio-inspired whisker actuation','Adept','natalia-sanchez','https://www.linkedin.com/in/natalia-sanchez-tamayo/',2],
  ['Rut Martínez Miras','Doctoral Researcher, MPI-IS (Physical Intelligence Department) · functionalized kirigami','Adept','rut','https://www.linkedin.com/in/rutmmiras/',2],
- ['Ezgi Sezer','M.Sc. thesis, Univ. Stuttgart · bio-inspired additive manufacturing','Apprentice','ezgi','https://www.linkedin.com/in/ezgi-sezer-5b2ba5172/',0],
- ['Vasiliki Kotsali','M.Sc. thesis, Univ. Stuttgart · biomolecular crystals','Apprentice','vasiliki','https://www.linkedin.com/in/vasiliki-kotsali-a7268a32a/',0],
- ['Ingrid Lisset Suaste Arroyo','M.Sc. thesis, Univ. Stuttgart · metallic nanowhisker functionalization','Apprentice','ingrid','https://www.linkedin.com/in/ingrid-lisset-suaste-arroyo/',0],
- ['Sophia Moell','B.Sc. thesis, Univ. Stuttgart · bio-inspired sensors for quantum applications','Novice','sophia','',0],
+ ['Ezgi Sezer','M.Sc. thesis, Univ. Stuttgart · functional gradient 3D printing for bio-inspired meta-structures','Apprentice','ezgi','https://www.linkedin.com/in/ezgi-sezer-5b2ba5172/',0],
+ ['Vasiliki Kotsali','M.Sc. thesis, Univ. Stuttgart · keratin-derived crystal-like structures for biodegradable hydrogels','Apprentice','vasiliki','https://www.linkedin.com/in/vasiliki-kotsali-a7268a32a/',0],
+ ['Ingrid Lisset Suaste Arroyo','M.Sc. thesis, Univ. Stuttgart · structure, function and elemental makeup of cellulose-enriched bird nests','Apprentice','ingrid','https://www.linkedin.com/in/ingrid-lisset-suaste-arroyo/',0],
+ ['Sophia Moell','B.Sc. thesis, Univ. Stuttgart · bio-inspired sensors for quantum applications','','sophia','',1],
  ['Zoula','Squad mascot · good dog','Familiar','zoula.png','',3],
  ['Quesito','Squad support · good stuffed animal','Familiar','quesito','',3],
  ['Svetlana Griego','M.Sc. thesis, Univ. Stuttgart · chemical and mechanical analysis of keratin','','svetlana','https://www.linkedin.com/in/svgriego/',1],
@@ -1047,13 +1267,13 @@ function squadItem([n,r,k,ph,li]){
   const ini=n.replace(/\(.*?\)/,'').trim().split(/\s+/).map(w=>w[0]).slice(0,2).join('');
   const av=ph?`<img class="avatar" src="images/squad/${ph.includes('.')?ph:ph+'.jpg'}" alt="${esc(altFor(n))}" width="48" height="48" loading="lazy">`:`<span class="avatar avatar-ini" aria-hidden="true">${ini}</span>`;
   const name=li?`<a href="${li}" class="li-link">${esc(n)}<span class="li-tag" aria-label="LinkedIn profile">in</span></a>`:esc(n);
-  return `<li>${av}<div><div class="n">${name}${k?` <span class="rank">${k}</span>`:''}</div><div class="r">${esc(r)}</div></div></li>`;
+  return `<li>${av}<div><div class="n">${name}${k?` <span class="rank">${k}</span>`:''}</div>${r?`<div class="r">${esc(r)}</div>`:''}</div></li>`;
 }
 document.getElementById('mentees').innerHTML=MENTEES.filter(m=>m[5]===0).sort(byFirst).map(squadItem).join('');
 document.getElementById('guests').innerHTML=MENTEES.filter(m=>m[5]===2).sort(byFirst).map(squadItem).join('');
 document.getElementById('mascots').innerHTML=MENTEES.filter(m=>m[5]===3).sort(byFirst).map(squadItem).join('');
 document.getElementById('alumni').innerHTML=MENTEES.filter(m=>m[5]===1).sort(byFirst).map(squadItem).join('');
-const COLLABS=[['Katsuya Inoue','WPI-SKCM²','katsuya-inoue.jpg'],['Malcolm Kadodwala','University of Glasgow','malcolm-kadodwala.jpg'],['Susanne Hoffmann','MPI-BI','susanne-hoffmann.jpg'],['Maude Baldwin','MPI-BI','maude-baldwin.jpg'],['Cassandra Donatelli','UW Tacoma','cassandra-donatelli.jpg'],['Bart Boom','Univ. of Washington','bart-boom.jpg'],['Megan Vandenberg','Univ. of Washington','megan-vandenberg.jpg'],['Gregory Sawicki','Georgia Tech','gregory-sawicki.jpg'],['Christoph Keplinger','MPI-IS','christoph-keplinger.jpg'],['Florian Hartmann','MPI-IS','florian-hartmann.jpg'],['Gunther Richter','MPI-IS','gunther-richter.jpg'],['Michael Muehlebach','MPI-IS','michael-muehlebach.jpg'],['Vesna Srot','MPI-FKF','vesna-srot.jpg'],['Peter A. van Aken','MPI-FKF','peter-van-aken.jpg'],['Giulia Ballardini','MPI-IS','giulia-ballardini.jpg'],['Lawrence Smith','MPI-IS','lawrence-smith.jpg'],['Muhammad Yunusa','MPI-IS','muhammad-yunusa.jpg'],['Jelena Lazovic Zinnanti','MPI-IS','jelena-zinnanti.jpg'],['Michael Brecht','HU Berlin','michael-brecht.jpg'],['Elisabetta Matsumoto','Georgia Tech','elisabetta-matsumoto.jpg'],['Abigale Stangl','Georgia Tech','abigale-stangl.jpg'],['Maegan Tucker','Georgia Tech','maegan-tucker.jpg'],['Roxanne Moore','Georgia Tech','roxanne-moore.jpg'],['Krishma Singal','Rice University','krishma-singal.jpg'],['David L. Hu','Georgia Tech','david-hu.jpg'],['Adam Summers','Univ. of Washington','adam-summers.jpg'],['Karly Cohen','Univ. of Washington','karly-cohen.jpg'],['Claire Higgins','Imperial College','claire-higgins.jpg'],['Joseph Mendelson III','Zoo Atlanta','joseph-mendelson.jpg']];
+const COLLABS=[['Katsuya Inoue','WPI-SKCM²','katsuya-inoue.jpg'],['Malcolm Kadodwala','University of Glasgow','malcolm-kadodwala.jpg'],['Susanne Hoffmann','MPI-BI','susanne-hoffmann.jpg'],['Maude Baldwin','MPI-BI','maude-baldwin.jpg'],['Cassandra Donatelli','UW Tacoma','cassandra-donatelli.jpg'],['Bart Boom','Univ. of Washington','bart-boom.jpg'],['Gregory Sawicki','Georgia Tech','gregory-sawicki.jpg'],['Christoph Keplinger','MPI-IS','christoph-keplinger.jpg'],['Florian Hartmann','MPI-IS','florian-hartmann.jpg'],['Gunther Richter','MPI-IS','gunther-richter.jpg'],['Michael Muehlebach','MPI-IS','michael-muehlebach.jpg'],['Vesna Srot','MPI-FKF','vesna-srot.jpg'],['Peter A. van Aken','MPI-FKF','peter-van-aken.jpg'],['Giulia Ballardini','MPI-IS','giulia-ballardini.jpg'],['Lawrence Smith','MPI-IS','lawrence-smith.jpg'],['Muhammad Yunusa','MPI-IS','muhammad-yunusa.jpg'],['Jelena Lazovic Zinnanti','MPI-IS','jelena-zinnanti.jpg'],['Michael Brecht','HU Berlin','michael-brecht.jpg'],['Elisabetta Matsumoto','Georgia Tech','elisabetta-matsumoto.jpg'],['Abigale Stangl','Georgia Tech','abigale-stangl.jpg'],['Maegan Tucker','Georgia Tech','maegan-tucker.jpg'],['Roxanne Moore','Georgia Tech','roxanne-moore.jpg'],['Krishma Singal','Rice University','krishma-singal.jpg'],['David L. Hu','Georgia Tech','david-hu.jpg'],['Adam Summers','Univ. of Washington','adam-summers.jpg'],['Karly Cohen','Univ. of Washington','karly-cohen.jpg'],['Claire Higgins','Imperial College','claire-higgins.jpg'],['Joseph Mendelson III','Zoo Atlanta','joseph-mendelson.jpg']];
 /* allied guilds: same roster layout as the squad; a photo file in the third field replaces the initials */
 /* lab or profile page for each ally (verified); LinkedIn added only where known */
 const ALLY_WEB={
@@ -1073,7 +1293,6 @@ const ALLY_WEB={
  'Roxanne Moore':'https://www.me.gatech.edu/faculty/moore'
 };
 const ALLY_LI={
- 'Megan Vandenberg':'https://www.linkedin.com/in/megan-louise-vandenberg-a04917209/',
  'Katsuya Inoue':'https://www.linkedin.com/in/katsuya-inoue-bb126444/',
  'Malcolm Kadodwala':'https://www.linkedin.com/in/malcolm-kadodwala-08234437/',
  'Bart Boom':'https://www.linkedin.com/in/bart-boom/',
